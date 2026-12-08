@@ -12,8 +12,8 @@ In my free time, I delve into scalability challenges and design patterns, sharin
 
 - [Bellangelo/Ghost-debt](https://github.com/Bellangelo/Ghost-debt) (2 months ago)
 - [symfony/symfony-docs](https://github.com/symfony/symfony-docs) (3 months ago)
-- [symfony/symfony](https://github.com/symfony/symfony) (3 months ago)
 - [symfony/console](https://github.com/symfony/console) (3 months ago)
+- [symfony/symfony](https://github.com/symfony/symfony) (3 months ago)
 - [futured-ai/futured-ai.github.io](https://github.com/futured-ai/futured-ai.github.io) (4 months ago)
 - [Bellangelo/type-coverage-updater](https://github.com/Bellangelo/type-coverage-updater) (6 months ago)
 - [Bellangelo/architecture-catas](https://github.com/Bellangelo/architecture-catas) (7 months ago)
