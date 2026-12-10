@@ -16,7 +16,7 @@ In my free time, I delve into scalability challenges and design patterns, sharin
 - [symfony/symfony](https://github.com/symfony/symfony) (3 months ago)
 - [futured-ai/futured-ai.github.io](https://github.com/futured-ai/futured-ai.github.io) (4 months ago)
 - [Bellangelo/type-coverage-updater](https://github.com/Bellangelo/type-coverage-updater) (6 months ago)
-- [Bellangelo/architecture-catas](https://github.com/Bellangelo/architecture-catas) (7 months ago)
+- [Bellangelo/architecture-catas](https://github.com/Bellangelo/architecture-catas) (8 months ago)
 - [guanguans/package-skeleton](https://github.com/guanguans/package-skeleton) (8 months ago)
 - [Bellangelo/phpstan-migration-rules](https://github.com/Bellangelo/phpstan-migration-rules) (8 months ago)
 
